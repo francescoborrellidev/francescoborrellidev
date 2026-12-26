@@ -30,7 +30,7 @@ React · TypeScript · Vite · Cloudflare D1 · AI vision · PWA
 
 ### Cromio
 
-<a href="https://cromio-e49.pages.dev/landing"><img src="assets/cromio.webp" alt="Cromio landing page: a mirror selfie of a woman in a black dress, with a style comment from Enzo, the AI concierge, and a colour palette strip below" width="960"></a>
+<a href="https://cromio-e49.pages.dev/landing"><img src="assets/cromio.webp" alt="Cromio landing page: the &quot;Armocromia&quot; (colour analysis) card, with a twelve-colour palette and what the analysis covers" width="960"></a>
 
 Generic style quizzes know nothing about your wardrobe or the occasion. Cromio analyses colour season, body shape and face shape from photos, then Enzo, an AI concierge, suggests outfits from the clothes you own.
 
