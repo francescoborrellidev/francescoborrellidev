@@ -10,6 +10,7 @@ I like turning real-world problems into products people actually use: clean UI, 
 ![Astro](https://img.shields.io/badge/Astro-0C1222?style=flat&logo=astro&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
@@ -21,8 +22,10 @@ I like turning real-world problems into products people actually use: clean UI, 
 
 ### 🚀 What I'm building
 
-- **[Fridge Home](https://fridge-home.pages.dev)** — a family PWA for pantry, vehicles and documents (React + Cloudflare Pages/KV/D1, AI briefings).
-- **Cromio** — color analysis & style PWA powered by Mistral Vision.
+- **[Knovilo](https://knovilo.wild-surf-0adf.workers.dev)** — a free microlearning PWA in Italian: one-minute cards across ten topics, each with a source you can open, plus quizzes and offline reading. AI drafts the cards, a person approves them (React, TypeScript, Cloudflare Workers, D1, Workers AI). [Case study](https://francescoborrelli.dev/progetti-realizzati/knovilo)
+- **[Fridge Home](https://fridge-home.pages.dev)** — a family PWA for the shared calendar, pantry, shopping list, chores and vehicles (React + Cloudflare Pages/KV/D1, AI briefings). [Case study](https://francescoborrelli.dev/progetti-realizzati/fridge-home)
+- **[Cromio](https://cromio-e49.pages.dev/landing)** — color analysis & style PWA powered by Mistral Vision, with Enzo, an AI style concierge. [Case study](https://francescoborrelli.dev/progetti-realizzati/cromio)
+- **[francescoborrelli.dev](https://francescoborrelli.dev)** — my portfolio, built with Astro: interactive Three.js illustrations and an AI assistant that answers from the site's own content (RAG on Cloudflare Workers AI).
 - **Claude AI Agency** — a 3D office for Claude Code sessions, staffed by sub-agents. *(personal project, not affiliated with Anthropic)*
 - **Claude Agency Control** — monitoring for Claude Code sessions with Telegram notifications and reports.
 - **WordPress plugins** — e.g. [DR-business-entry](https://github.com/francescoborrellidev/DR-business-entry), multilingual business info with full Elementor integration.
@@ -30,7 +33,7 @@ I like turning real-world problems into products people actually use: clean UI, 
 ### ⚡ How I work
 
 - Performance and SEO first: fast, accessible, indexable sites
-- Cloudflare-native infrastructure (Pages, Workers, KV, D1)
+- Cloudflare-native infrastructure (Pages, Workers, Workers AI, KV, D1)
 - AI-assisted development workflows with Claude Code and Cursor
 
 ### 📫 Let's connect
