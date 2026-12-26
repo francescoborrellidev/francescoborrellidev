@@ -40,7 +40,9 @@ React · Vite · Cloudflare Pages · D1 · AI vision · PWA
 
 ## Open source
 
-[DR-business-entry](https://github.com/francescoborrellidev/DR-business-entry) is a WordPress plugin that keeps multilingual business details in one place and reuses them in Elementor, shortcodes, email templates and contact links. The documentation is in Italian.
+[knovilo-editorial-lab](https://github.com/francescoborrellidev/knovilo-editorial-lab) is a human-in-the-loop editorial workflow for AI-assisted microlearning, built with React, TypeScript and Cloudflare Workers. AI prepares a draft; a person reviews it before anything is published. The demo is simulated and written from scratch.
+
+[DR-business-entry](https://github.com/francescoborrellidev/DR-business-entry) is a WordPress plugin that keeps multilingual business details in one place and reuses them in Elementor, shortcodes, email templates and contact links. The admin panel is in Italian.
 
 Other personal projects, not published as open source: [francescoborrelli.dev](https://www.francescoborrelli.dev) (Astro, Three.js and an assistant that answers from the site's own content), and two tools for Claude Code sessions, Claude AI Agency and Claude Agency Control (not affiliated with Anthropic).
 
