@@ -1,43 +1,58 @@
-# Hi, I'm Francesco 👋
+# Hi, I'm Francesco — Creative Developer.
 
-**Fullstack developer & web designer based in Florence, Italy.**
-8+ years building for the web, 80+ websites delivered — from fast marketing sites to PWAs and AI-powered tools.
+I design and build digital products from Florence, Italy: interface, frontend and architecture, with AI where it helps. I've been building for the web since 2017, with 80+ websites delivered.
 
-I like turning real-world problems into products people actually use: clean UI, solid architecture, and AI where it makes a real difference.
+[Portfolio](https://www.francescoborrelli.dev) · [LinkedIn](https://www.linkedin.com/in/francescoborrelli/)
 
-### 🛠 Stack
+## Selected products
 
-![Astro](https://img.shields.io/badge/Astro-0C1222?style=flat&logo=astro&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat&logo=elementor&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
-![Mistral AI](https://img.shields.io/badge/Mistral_AI-FA520F?style=flat&logo=mistralai&logoColor=white)
+These are my own products, with Italian interfaces. Their source code is private; the demos and case studies (in Italian) are public.
 
-### 🚀 What I'm building
+### Knovilo
 
-- **[Knovilo](https://knovilo.wild-surf-0adf.workers.dev)** — a free microlearning PWA in Italian: one-minute cards across ten topics, each with a source you can open, plus quizzes and offline reading. AI drafts the cards, a person approves them (React, TypeScript, Cloudflare Workers, D1, Workers AI). [Case study](https://francescoborrelli.dev/progetti-realizzati/knovilo)
-- **[Fridge Home](https://fridge-home.pages.dev)** — a family PWA for the shared calendar, pantry, shopping list, chores and vehicles (React + Cloudflare Pages/KV/D1, AI briefings). [Case study](https://francescoborrelli.dev/progetti-realizzati/fridge-home)
-- **[Cromio](https://cromio-e49.pages.dev/landing)** — color analysis & style PWA powered by Mistral Vision, with Enzo, an AI style concierge. [Case study](https://francescoborrelli.dev/progetti-realizzati/cromio)
-- **[francescoborrelli.dev](https://francescoborrelli.dev)** — my portfolio, built with Astro: interactive Three.js illustrations and an AI assistant that answers from the site's own content (RAG on Cloudflare Workers AI).
-- **Claude AI Agency** — a 3D office for Claude Code sessions, staffed by sub-agents. *(personal project, not affiliated with Anthropic)*
-- **Claude Agency Control** — monitoring for Claude Code sessions with Telegram notifications and reports.
-- **WordPress plugins** — e.g. [DR-business-entry](https://github.com/francescoborrellidev/DR-business-entry), multilingual business info with full Elementor integration.
+<a href="https://knovilo.wild-surf-0adf.workers.dev"><img src="assets/knovilo.webp" alt="Knovilo landing page: the book-shaped mascot between two sample cards, above the headline &quot;Scopri qualcosa. Ogni giorno.&quot; (Discover something. Every day.)" width="960"></a>
 
-### ⚡ How I work
+A curious fact with no source is easy to repeat and hard to check. Knovilo serves one-minute cards you can verify at the source, with quizzes and offline reading; AI drafts them and a person approves them.
 
-- Performance and SEO first: fast, accessible, indexable sites
-- Cloudflare-native infrastructure (Pages, Workers, Workers AI, KV, D1)
-- AI-assisted development workflows with Claude Code and Cursor
+React · TypeScript · Cloudflare Workers · D1 · Workers AI · PWA
 
-### 📫 Let's connect
+[Live demo](https://knovilo.wild-surf-0adf.workers.dev) · [Case study](https://www.francescoborrelli.dev/progetti-realizzati/knovilo)
 
-[![Website](https://img.shields.io/badge/francescoborrelli.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.francescoborrelli.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francescoborrelli)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/francescoborrellidev)
+### Fridge Home
+
+<a href="https://fridge-home.pages.dev"><img src="assets/fridge-home.webp" alt="Fridge Home landing page: the headline &quot;La casa in ordine, con tutta la famiglia.&quot; (A tidy home, with the whole family.) above a row of house-shaped mascots" width="960"></a>
+
+Family plans get scattered across chats, notes and personal calendars. Fridge Home keeps the calendar, pantry, shopping list, chores and vehicle deadlines in one shared place.
+
+React · TypeScript · Vite · Cloudflare D1 · AI vision · PWA
+
+[Live demo](https://fridge-home.pages.dev) · [Case study](https://www.francescoborrelli.dev/progetti-realizzati/fridge-home)
+
+### Cromio
+
+<a href="https://cromio-e49.pages.dev/landing"><img src="assets/cromio.webp" alt="Cromio landing page: a mirror selfie of a woman in a black dress, with a style comment from Enzo, the AI concierge, and a colour palette strip below" width="960"></a>
+
+Generic style quizzes know nothing about your wardrobe or the occasion. Cromio analyses colour season, body shape and face shape from photos, then Enzo, an AI concierge, suggests outfits from the clothes you own.
+
+React · Vite · Cloudflare Pages · D1 · AI vision · PWA
+
+[Live demo](https://cromio-e49.pages.dev/landing) · [Case study](https://www.francescoborrelli.dev/progetti-realizzati/cromio)
+
+## Open source
+
+[DR-business-entry](https://github.com/francescoborrellidev/DR-business-entry) is a WordPress plugin that keeps multilingual business details in one place and reuses them in Elementor, shortcodes, email templates and contact links. The documentation is in Italian.
+
+Other personal projects, not published as open source: [francescoborrelli.dev](https://www.francescoborrelli.dev) (Astro, Three.js and an assistant that answers from the site's own content), and two tools for Claude Code sessions, Claude AI Agency and Claude Agency Control (not affiliated with Anthropic).
+
+## How I build
+
+- I start from the content and the task, then design the visual system and the components.
+- React and TypeScript when the interface has real state; Astro when content should ship with little JavaScript.
+- Cloudflare (Pages, Workers, D1, KV, Workers AI) to take a product from idea to release.
+- Keyboard navigation, reduced motion, Core Web Vitals and technical SEO are part of the work.
+- AI drafts and suggests. Where a mistake matters, a person decides.
+- I also build with WordPress, WooCommerce and Elementor when editors need to run the site themselves.
+
+## Connect
+
+[francescoborrelli.dev](https://www.francescoborrelli.dev) · [LinkedIn](https://www.linkedin.com/in/francescoborrelli/)
