@@ -44,6 +44,8 @@ React · Vite · Cloudflare Pages · D1 · AI vision · PWA
 
 [fridge-home-sync-lab](https://github.com/francescoborrellidev/fridge-home-sync-lab) is an offline-first shared shopping list: two phones, one list, an unreliable connection. It shows optimistic updates, safe retries and explicit conflict resolution with React, IndexedDB, a service worker and Cloudflare Workers.
 
+[creative-ui-lab](https://github.com/francescoborrellidev/creative-ui-lab) is a page of interface patterns drawn to scale: command palette, responsive bento, dialog that becomes a bottom sheet, and a dashboard with a hand-written SVG chart. Built with Astro, React and TypeScript, with keyboard use, reduced motion and design tokens in view.
+
 [DR-business-entry](https://github.com/francescoborrellidev/DR-business-entry) is a WordPress plugin that keeps multilingual business details in one place and reuses them in Elementor, shortcodes, email templates and contact links. The admin panel is in Italian.
 
 Other personal projects, not published as open source: [francescoborrelli.dev](https://www.francescoborrelli.dev) (Astro, Three.js and an assistant that answers from the site's own content), and two tools for Claude Code sessions, Claude AI Agency and Claude Agency Control (not affiliated with Anthropic).
